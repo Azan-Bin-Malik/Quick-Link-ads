@@ -1,0 +1,3285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preparing Your Link - Quick Link</title>
+    <style>
+        :root {
+            --primary: #8B5CF6;
+            --primary-dark: #7C3AED;
+            --secondary: #A78BFA;
+            --success: #10B981;
+            --danger: #EF4444;
+            --warning: #F59E0B;
+            --light: #FFFFFF;
+            --dark: #1F2937;
+            --gray: #6B7280;
+            --gradient: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);
+            --shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+            --border-radius: 16px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--gradient);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Main Card */
+        .main-card {
+            background: var(--light);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Timer Section */
+        .timer-section {
+            margin-bottom: 30px;
+        }
+
+        .timer {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 20px 0;
+            text-shadow: 0 4px 8px rgba(139, 92, 246, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .timer-message {
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        /* Ads Section */
+        .ads-section {
+            margin: 40px 0;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            color: var(--dark);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .ad-container {
+            background: #F8FAFC;
+            border: 2px solid #E2E8F0;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin-bottom: 25px;
+            transition: var(--transition);
+        }
+
+        .ad-container:hover {
+            border-color: var(--primary);
+            background: #F0F4FF;
+        }
+
+        .ad-label {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .ad-content {
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray);
+        }
+
+        /* Continue Section */
+        .continue-section {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #E2E8F0;
+        }
+
+        .bottom-timer {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 15px 0;
+            text-shadow: 0 2px 4px rgba(139, 92, 246, 0.3);
+        }
+
+        .continue-btn {
+            background: var(--gray);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: var(--border-radius);
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: not-allowed;
+            opacity: 0.5;
+            transition: var(--transition);
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .continue-btn.ready {
+            background: var(--success);
+            opacity: 1;
+            cursor: pointer;
+        }
+
+        .continue-btn.ready:hover {
+            background: #0DA271;
+            transform: translateY(-2px);
+        }
+
+        .continue-message {
+            font-size: 1rem;
+            color: var(--gray);
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .timer {
+                font-size: 3rem;
+            }
+            
+            .bottom-timer {
+                font-size: 2rem;
+            }
+            
+            .main-card {
+                padding: 20px;
+            }
+            
+            .ad-container {
+                padding: 15px;
+            }
+        }
+
+        /* Focus styles */
+        button:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER SECTION -->
+        <header class="header">
+            <h1>Preparing Your Link…</h1>
+            <p>Please wait while we verify your access</p>
+        </header>
+
+        <!-- MAIN CONTENT CARD -->
+        <div class="main-card">
+            <!-- UPPER TIMER SECTION -->
+            <div class="timer-section">
+                <div class="timer" id="upper-timer">60</div>
+                <div class="timer-message">Please wait 60 seconds to continue</div>
+            </div>
+
+            <!-- ADS SECTION -->
+            <div class="ads-section">
+                <h3 class="section-title">Advertisement</h3>
+                
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+               <script type="text/javascript">
+	atOptions = {
+		'key' : 'fd54cdbf86cde671985d75b5b2bd4b4e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/fd54cdbf86cde671985d75b5b2bd4b4e/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+        <script type="text/javascript">
+	atOptions = {
+		'key' : 'd89b0821f2f20c8ddea304f00be73102',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/d89b0821f2f20c8ddea304f00be73102/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+   <script type="text/javascript">
+	atOptions = {
+		'key' : '48ff5a419382cfe07ab746ce5efb06d9',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//charmingpoliteinjunction.com/48ff5a419382cfe07ab746ce5efb06d9/invoke.js"></script>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+<script async="async" data-cfasync="false" src="//charmingpoliteinjunction.com/73f68910879af5d2781f3e74b44cc335/invoke.js"></script>
+<div id="container-73f68910879af5d2781f3e74b44cc335"></div>
+
+
+            <!-- CONTINUE SECTION WITH BOTTOM TIMER -->
+            <div class="continue-section">
+                <div class="bottom-timer" id="bottom-timer">60</div>
+                <div class="timer-message">Time remaining to continue</div>
+                
+                <button class="continue-btn" id="continue-btn" disabled>
+                    WAITING... (60s)
+                </button>
+                
+                <div class="continue-message" id="continue-message">
+                    Please wait for the timer to complete
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>Powered by Quick Link</p>
+        </footer>
+    </div>
+
+    <script>
+        // Ads Redirect Page - Timer Based Only
+        // ====================================
+
+        // STATE MANAGEMENT
+        let state = {
+            timerDone: false,
+            targetUrl: null,
+            countdown: 60,
+            countdownInterval: null
+        };
+
+        // DOM ELEMENTS
+        const elements = {
+            upperTimer: document.getElementById('upper-timer'),
+            bottomTimer: document.getElementById('bottom-timer'),
+            continueBtn: document.getElementById('continue-btn'),
+            continueMessage: document.getElementById('continue-message')
+        };
+
+        // MAIN INITIALIZATION
+        function init() {
+            parseTargetUrl();
+            startCountdownTimer();
+        }
+
+        // URL PARSING LOGIC
+        function parseTargetUrl() {
+            const urlParams = new URLSearchParams(window.location.search);
+            state.targetUrl = urlParams.get('target');
+            
+            if (!state.targetUrl) {
+                alert('Error: No target URL provided. Please contact the link owner.');
+                return false;
+            }
+            
+            // Validate URL format
+            try {
+                new URL(state.targetUrl);
+                return true;
+            } catch (e) {
+                alert('Error: Invalid target URL format.');
+                return false;
+            }
+        }
+
+        // TIMER FUNCTIONALITY
+        function startCountdownTimer() {
+            // Update both timers
+            elements.upperTimer.textContent = state.countdown;
+            elements.bottomTimer.textContent = state.countdown;
+            elements.continueBtn.textContent = `WAITING... (${state.countdown}s)`;
+            
+            state.countdownInterval = setInterval(() => {
+                state.countdown--;
+                
+                // Update both timers
+                elements.upperTimer.textContent = state.countdown;
+                elements.bottomTimer.textContent = state.countdown;
+                elements.continueBtn.textContent = `WAITING... (${state.countdown}s)`;
+                
+                if (state.countdown <= 0) {
+                    clearInterval(state.countdownInterval);
+                    state.timerDone = true;
+                    enableContinueButton();
+                }
+            }, 1000);
+        }
+
+        // ENABLE CONTINUE BUTTON
+        function enableContinueButton() {
+            elements.upperTimer.textContent = '0';
+            elements.bottomTimer.textContent = '0';
+            elements.continueBtn.disabled = false;
+            elements.continueBtn.classList.add('ready');
+            elements.continueBtn.textContent = 'CLICK TO CONTINUE';
+            elements.continueMessage.textContent = 'Timer completed! Click the button below to proceed to your destination';
+        }
+
+        // REDIRECT TO TARGET URL
+        function redirectToTarget() {
+            if (state.targetUrl) {
+                window.location.href = state.targetUrl;
+            }
+        }
+
+        // EVENT LISTENERS
+        elements.continueBtn.addEventListener('click', redirectToTarget);
+
+        // Initialize when DOM is loaded
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    </script>
+</body>
+</html>
